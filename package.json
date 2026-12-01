@@ -1,0 +1,28 @@
+{
+  "name": "hodge-sphere",
+  "version": "1.0.0",
+  "description": "Hodge-Bohr Concentric Sphere — Möbius Toroidal Self-Consuming Vortex & Hodge Conjecture Verification Engine",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix moebius-vortex run dev",
+    "build": "npm --prefix moebius-vortex run build",
+    "start": "npm --prefix moebius-vortex run server",
+    "preview": "npm --prefix moebius-vortex run preview",
+    "install:all": "npm --prefix moebius-vortex install",
+    "java:compile": "javac -d hodge-conjecture-engine/bin -sourcepath hodge-conjecture-engine/src hodge-conjecture-engine/src/com/hodge/Main.java",
+    "java:run": "java -cp hodge-conjecture-engine/bin com.hodge.Main hodge-conjecture-engine/hodge-results.json",
+    "test": "npm run java:compile && npm run java:run && npm run build"
+  },
+  "keywords": [
+    "threejs",
+    "react-three-fiber",
+    "hodge-conjecture",
+    "bohr-model",
+    "quantum-mechanics",
+    "algebraic-cycles",
+    "picard-lefschetz",
+    "moebius-vortex"
+  ],
+  "author": "dimensionalpulsar",
+  "license": "MIT"
+}

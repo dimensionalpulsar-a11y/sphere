@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+package-lock.json.bak
+
+# Production Build Outputs
+dist/
+dist-ssr/
+build/
+*.local
+
+# Java Build Artifacts
+*.class
+bin/
+target/
+.gradle/
+*.jar
+
+# Environment and Secrets (CRITICAL)
+.env
+.env.*
+!.env.example
+*.token
+*.key
+glpat-*
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor & OS Artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
